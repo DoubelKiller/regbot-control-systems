@@ -12,6 +12,10 @@ How does a controller that stops a robot at a target change when the same wheels
 | [![Measured path through four turns](balance/assets/square.png)](balance/) | [![The measured position lags behind both simulated responses](position/assets/position-test.png)](position/) |
 | Four feedback loops coordinate wheel speed, tilt, forward speed and position. In a separate straight run the robot reached **1.98 m** on a **2.00 m** command before returning. | The wheels were identified off the floor. Under load the robot approached the target more slowly than predicted. The [replay](position/replay.py) isolates the effect of moving the lead filter. |
 
+## My contribution and the team experiments
+
+I worked with three teammates on the motor identification, position control and balancing experiments. We reported the measurements and controller designs jointly. To make the results easier to check, this repository separates the [recorded floor tests](position/) from the [Python reconstruction](position/replay.py) and [frequency calculations](balance/check_design.py) added for the portfolio.
+
 ## Why the filter matters
 
 Moving the lead filter into feedback leaves the loop gain unchanged. A sudden change in target position then reaches the controller without passing through the lead filter. With the same linear model and a **0.50 m** step, that decision traded speed for less overshoot.
@@ -36,4 +40,4 @@ python3 position/replay.py --csv > response.csv
 
 ## Source and scope
 
-The laboratory work, measured plots and controller designs come from the DTU team reports credited in [balance](balance/) and [position](position/). The Python checks were written for the portfolio. They reconstruct selected design calculations from the reports. The raw robot logs and original Simulink projects are outside this repository.
+The [balance](balance/) and [position](position/) notes identify the original reports and controller coefficients. The raw robot logs and editable Simulink projects are outside this repository.
