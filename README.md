@@ -1,6 +1,6 @@
 # RegBot · Position and balance control
 
-[![Automated checks](https://github.com/DoubelKiller/regbot-control-systems/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/DoubelKiller/regbot-control-systems/actions/workflows/ci.yml) · [Engineering portfolio](https://github.com/DoubelKiller)
+[![Automated checks](https://github.com/eduardlych/regbot-control-systems/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/eduardlych/regbot-control-systems/actions/workflows/ci.yml) · [Engineering portfolio](https://github.com/eduardlych)
 
 **Eduard Lych · DTU 34721 · Linear Control Design 1**  
 System identification · MATLAB / Simulink · Hardware trials · Python
